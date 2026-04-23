@@ -1,0 +1,33 @@
+.emptyContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 20px;
+  text-align: center;
+  background: var(--color-card-bg);
+  border-radius: 16px;
+  border: 1px dashed var(--color-border);
+  margin: 40px 0;
+}
+
+.iconWrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--color-hover-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.icon {
+  color: var(--color-text-muted);
+}
+
+.message {
+  color: var(--color-text-main);
+  font-size: 1.25rem;
+  font-weight: 500;
+}

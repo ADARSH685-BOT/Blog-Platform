@@ -1,0 +1,49 @@
+.form {
+  background: var(--color-card-bg);
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  margin-bottom: 32px;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 1.25rem;
+  color: var(--color-text-main);
+}
+
+.error {
+  color: var(--color-accent-primary);
+  background-color: rgba(255, 107, 107, 0.1);
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.inputGroup {
+  margin-bottom: 16px;
+}
+
+.input, .textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-bg);
+  transition: all var(--transition-fast);
+}
+
+.input:focus, .textarea:focus {
+  outline: none;
+  border-color: var(--color-text-main);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.submitBtn {
+  margin-top: 8px;
+}
